@@ -1,5 +1,10 @@
 # Conversion_Rate_Challenge
 
+![Python](https://img.shields.io/badge/python-3.8+-blue)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E)
+![XGBoost](https://img.shields.io/badge/XGBoost-Ensemble-green)
+![ML](https://img.shields.io/badge/ML-Stacking_Classifier-orange)
+
 ## 📌 Project Overview
 This project was developed as part of my Data Science training. The goal is to build a high-performance machine learning model capable of predicting whether a website visitor will subscribe to a newsletter.
 
